@@ -1,0 +1,22 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://bioniq-uk-dev.myshopify.com/admin/api/2024-01/graphql.json
+    body:
+      encoding: UTF-8
+      string: '{"query":"{ products(first: 5) { edges { node { id title } } } }"}'
+    headers:
+      Content-Type:
+      - application/json
+      X-Shopify-Access-Token:
+      - DUMMY_SHOPIFY_ACCESS_TOKEN
+  response:
+    status:
+      code: 200
+      message: OK
+    body:
+      encoding: UTF-8
+      string: '{"data":{"products":{"edges":[{"node":{"id":"gid://shopify/Product/1","title":"Daily Blend"}}]}}}'
+  recorded_at: Tue, 06 Feb 2024 10:00:00 GMT
+recorded_with: VCR 6.2.0
