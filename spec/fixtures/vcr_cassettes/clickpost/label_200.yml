@@ -1,0 +1,9 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://clickpost-labels.s3.amazonaws.com/labels/123.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=DUMMY_AWS_ACCESS_KEY_ID%2F20240206%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20240206T100000Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=fcd9ca171c74bd7d265799b71d7a5b378aef00e2208e0f9070758721b1f8edc5
+  response:
+    status:
+      code: 200
+recorded_with: VCR 6.2.0
