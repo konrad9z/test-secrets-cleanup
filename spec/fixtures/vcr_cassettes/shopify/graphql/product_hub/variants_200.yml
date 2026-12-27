@@ -1,0 +1,22 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://bioniq-dach-dev.myshopify.com/admin/api/2024-01/graphql.json
+    body:
+      encoding: UTF-8
+      string: '{"query":"{ products(first: 5) { edges { node { id title } } } }"}'
+    headers:
+      Content-Type:
+      - application/json
+      X-Shopify-Access-Token:
+      - DUMMY_SHOPIFY_ACCESS_TOKEN
+  response:
+    status:
+      code: 200
+      message: OK
+    body:
+      encoding: UTF-8
+      string: '{"data":{"productVariants":{"edges":[{"node":{"id":"gid://shopify/ProductVariant/7","title":"30 days"}}]}}}'
+  recorded_at: Tue, 06 Feb 2024 10:00:00 GMT
+recorded_with: VCR 6.2.0
