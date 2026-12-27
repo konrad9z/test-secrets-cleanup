@@ -1,0 +1,11 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://api.opentok.com/session/create
+  response:
+    status:
+      code: 200
+    body:
+      string: '[{"session_id":"MV9zaHBhdF82YzVkODU5OGNiMDNjNTU5NDk1ZmJlYmU2ZmNlNzIxOX5zZXNzaW9u","project_id":"12345678"}]'
+recorded_with: VCR 6.2.0
