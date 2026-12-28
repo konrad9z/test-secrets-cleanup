@@ -1,0 +1,9 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://aramex-labels.s3.eu-west-1.amazonaws.com/labels/HLF-2002.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5JQ3IZKD2KWNTMXU%2F20261228%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Expires=900&X-Amz-Signature=4e6c95e3c7bc9b1633e0438243c6649f7665cc882227498b47771f762aacac38
+  response:
+    status:
+      code: 200
+recorded_with: VCR 6.2.0
